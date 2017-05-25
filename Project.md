@@ -32,7 +32,7 @@ This project is a MEAN stack Web application to provide platform to philanthropi
 
 ## Relationship:
 
-User to User
+### User to User
 1.	Philanthropist:
 •	One Philanthropist can donate in many organizations or to individuals.
 •	One Philanthropist can join many organizations.
@@ -46,7 +46,7 @@ User to User
 •	One individual can Connect to many nonprofit organization to ask for help.
 •	One individual Can join many no-profit organization to help others.
 
-## User to Domain Objects:
+### User to Domain Objects:
 1.	Philanthropist:
 •	One Philanthropist can support many causes.
 •	One Philanthropist can search for categories of causes, events and organization to join and support.
@@ -60,17 +60,20 @@ User to User
 •	One individual can search for categories of causes, events and organization to join or ask for help.
 
 
-## Domain Objects to Domain Objects:
+### Domain Objects to Domain Objects:
 1.	Non-profit organization
 •	Can organize many causes and events.
 •	Can be categorized into many causes.
 •	Can have many reviews.
+
 2.	Categories
 •	Has many organizations
 •	Has many causes and events
+
 3.	Causes and events
 •	One event can be organized by one or more organizations.
 •	One Cause and events fits in one category.
+
 4.	Reviews of Organization
-•	Can have many comments 
-•	Many reviews can be given to one organization
+•	Can have many comments. 
+•	Many reviews can be given to one organization.

@@ -1,0 +1,1 @@
+![Class Diagram](https://github.com/avnighael/ghael-avni-webdev/blob/master/public/project/Class%20Diagram/OnlineCharityManagementSystem.png)

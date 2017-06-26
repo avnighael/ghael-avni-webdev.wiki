@@ -1,5 +1,9 @@
 ## Problem Statement:
-This project is a MEAN stack Web application to provide platform to philanthropic people to help non-profit organizations with online donations. The people can support any organization and causes they care about and can raise needful. Any individual can add join and raise the fund for themselves or for charity or build/connect to a non-profit organization. The users can also find the charity or non-profit events happening near them if he is interested in personally attending the event.
+This project is a MEAN stack Web application to provide platform to philanthropic people to help non-profit organizations with online donations. A donor can search, bookmark, add to wishlist and comment on project. Also, they can follow each other to see their favorite projects and can also give comment on projects. A representative of non-profit organization can create volunteer opportunity for his organization project in which donor can choose to participate.
+
+The donors can search for active projects according to keywords, country, and causes and also by organization. A donor can support any organization by giving donations to the active project of his choice and causes he care about. Also, he can search for opportunities created by the representatives of non-profit organization and can participate to volunteer. A donor can add any projects to favorite and wishlist. The donors can follow each other to see their favorite projects and can also give comment on projects.
+
+
 
 ## Domain objects:
 1.	Non-profit organization
